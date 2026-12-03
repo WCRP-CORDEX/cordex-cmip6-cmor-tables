@@ -1812,6 +1812,25 @@
                     "Canadian Regional Climate Model version 5"
                 ]
             },
+            "CanRCM5-SBCD-SN": {
+                "activity_participation": [
+                    "DD"
+                ],
+                "cohort": [
+                    "Registered"
+                ],
+                "institution_id": [
+                    "CCCma"
+                ],
+                "label": "CanRCM5-SBCD-SN",
+                "license": "https://cordex.org/data-access/cordex-cmip6-data/cordex-cmip6-terms-of-use",
+                "source_id": "CanRCM5-SBCD-SN",
+                "source_type": "ARCM",
+                "source": [
+                    "Canadian Regional Climate Model version 5 with Systematic Bias Correction with Diagnostic correction of driving data (2026)",
+                    "Canadian Regional Climate Model version 5 with Systematic Bias Correction with Diagnostic correction of driving data"
+                ]
+            },
             "CanRCM5-SN": {
                 "activity_participation": [
                     "DD"
