@@ -2153,6 +2153,25 @@
                     "ICON model in Climate Limited-area Mode (ICON-CLM), Version 202604-1-1"
                 ]
             },
+            "MAR3-13": {
+                "activity_participation": [
+                    "DD"
+                ],
+                "cohort": [
+                    "Registered"
+                ],
+                "institution_id": [
+                    "ULiege"
+                ],
+                "label": "MAR v3.13",
+                "license": "https://cordex.org/data-access/cordex-cmip6-data/cordex-cmip6-terms-of-use",
+                "source_id": "MAR3-13",
+                "source_type": "ARCM",
+                "source": [
+                    "The ULiege Regional Climate Model MAR, version 3.13 (2024)",
+                    "The ULiege Regional Climate Model MAR, version 3.13"
+                ]
+            },
             "MedX-CM": {
                 "activity_participation": [
                     "DD"
